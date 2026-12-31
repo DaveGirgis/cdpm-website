@@ -201,15 +201,16 @@ collections:
               - { name: text, label: Text, widget: text }
               - { name: show, label: Show, widget: boolean, default: true }
           - name: cancellations
-            label: Cancelled dates
-            hint: "Each cancelled date shows in red at the top of the home page Next match box as soon as you publish, and disappears by itself after the date. When it is the next date, it is crossed out and the following date is shown. Leave the list empty when nothing is cancelled."
+            label: Cancelled or rescheduled dates
+            hint: "Each cancelled date shows in red at the top of the home page Next match box as soon as you publish, and disappears by itself after the date. When it is the next date, it is crossed out and the following date is shown. To move an event instead, also fill in Rescheduled to: the new date is then shown as the next match until it passes. Leave the list empty when nothing is cancelled."
             widget: list
             required: false
             summary: "{{fields.date}} {{fields.event}}"
             fields:
               - { name: date, label: Date, hint: "Match = 1st Saturday, workshop = 4th Saturday. The date must be the exact day to show as cancelled.", widget: datetime, format: YYYY-MM-DD, date_format: MMMM D, YYYY, time_format: false }
+              - { name: moved_to, label: Rescheduled to, hint: "Only if the event moves to a new date. Leave empty for a plain cancellation. If it moves again, change this date.", widget: datetime, format: YYYY-MM-DD, date_format: "MMMM D, YYYY", time_format: false, required: false, default: "" }
               - { name: event, label: Event, widget: select, options: [match, workshop], default: match }
-              - { name: note, label: Note, hint: "Shown in red, e.g. Cancelled due to Hunting Trip", widget: string, default: Cancelled }
+              - { name: note, label: Note, hint: "Shown in red, e.g. Cancelled due to Hunting Trip. Optional for a rescheduled date: the new date is added for you.", widget: string, required: false, default: Cancelled }
       - name: years
         label: Year notices
         file: data/years.yaml

@@ -33,5 +33,6 @@ cancellations:
     note: Cancelled due to Hunting Trip
     date: 2026-12-05
   - event: match
-    note: Rescheduled to January 16th
+    note: ""
     date: 2027-01-02
+    moved_to: 2027-01-16

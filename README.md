@@ -26,13 +26,14 @@ Other things you can change there:
 
 | Section | What it controls |
 |---|---|
-| Site settings → Schedule and announcements | Home-page "Next match" box, sign-in times, cost, announcements, cancelled dates |
+| Site settings → Schedule and announcements | Home-page "Next match" box, sign-in times, cost, announcements, cancelled or rescheduled dates |
 | Site settings → Year notices | A note at the top of one year's results page |
 | Pages | Home, Qualifier, Workshop, FAQ, Contact |
 | Photo albums | Photo galleries |
 
 The "Next match" and "Workshop" dates are worked out automatically (first and
-fourth Saturday). To cancel one, add it under **Cancelled dates**.
+fourth Saturday). To cancel one, add it under
+**Cancelled or rescheduled dates**. To move one, also fill in **Rescheduled to**.
 
 ## How it's organised
 
